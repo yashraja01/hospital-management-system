@@ -1,0 +1,27 @@
+# --- Private interview prep: NEVER commit this ---
+INTERVIEW_NOTES.md
+
+# --- C++ build artifacts ---
+*.exe
+*.o
+*.obj
+cpp-backend/build/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Node / React ---
+node_modules/
+frontend/dist/
+
+# --- Generated at runtime: database, CSV exports, server logs ---
+# keep the folder, ignore everything created inside it
+data/*
+!data/.gitkeep
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
